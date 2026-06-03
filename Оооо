@@ -1,0 +1,2 @@
+python bot.py
+pip install python-telegram-bot
